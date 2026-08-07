@@ -1,5 +1,5 @@
 """
-URL configuration for Arman_015_CaloryCounter project.
+URL configuration for Yeasin_015_CaloryCounter project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/6.0/topics/http/urls/
