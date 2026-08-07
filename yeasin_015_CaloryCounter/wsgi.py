@@ -1,5 +1,5 @@
 """
-WSGI config for Arman_015_CaloryCounter project.
+WSGI config for Yeasin_015_CaloryCounter project.
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 
