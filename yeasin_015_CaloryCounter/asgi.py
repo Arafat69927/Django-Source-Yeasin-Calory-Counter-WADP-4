@@ -1,5 +1,5 @@
 """
-ASGI config for Arman_015_CaloryCounter project.
+ASGI config for Yeasin_015_CaloryCounter project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 
@@ -11,6 +11,6 @@ import os
 
 from django.core.asgi import get_asgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Arman_015_CaloryCounter.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Yeasin_015_CaloryCounter.settings')
 
 application = get_asgi_application()
